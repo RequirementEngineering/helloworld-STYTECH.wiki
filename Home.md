@@ -33,3 +33,6 @@ Tester
 Deployment specialist 
 Costumer
 End user
+artifact: 
+is related at the process or method or stages of development
+An artifact is one of many kinds of tangible by-products produced during the development of software. 
